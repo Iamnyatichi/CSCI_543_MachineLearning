@@ -14,6 +14,7 @@ by registering through [Gurobi Academic License](https://www.gurobi.com/academic
 ## 3. Datasets
 The following datasets were used:
 - Census Transportation Planning Products (CTPP) census tract-level commuting flows. [CTPP](https://ctppdata.transportation.org/#/index).
+  I used the CTPP Data API from CTPP after creating an account for free on the provided link [CTPP Data API](https://ctppdata.transportation.org/api).
 - OpenStreetMap-based network distance matrix: Attached in the folder (19820_network_distance_2021.npz).
 - TIGER/Line census tract shapefiles. [US Census](https://www2.census.gov/geo/tiger/TIGER2025/TRACT/tl_2025_26_tract.zip).
 ## 4. Running the Code
