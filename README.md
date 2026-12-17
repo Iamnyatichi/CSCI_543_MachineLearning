@@ -18,7 +18,7 @@ The following datasets were used:
 - OpenStreetMap-based network distance matrix: Attached in the folder (19820_network_distance_2021.npz).
 - TIGER/Line census tract shapefiles. [US Census](https://www2.census.gov/geo/tiger/TIGER2025/TRACT/tl_2025_26_tract.zip).
 ## 4. Running the Code
-- Open the submitted Jupyter notebook (CSCI543ML_Detroit_MSA.ipynb) in Google Colab. There is a direct link to connect to Colab labeled (Open in Colab)
+- Open the submitted Jupyter notebook in form of PDF (Because of API Keys) (CSCI543ML_Detroit_MSA.ipynb-) in Google Colab. There is a direct link to connect to Colab labeled (Open in Colab)
  <img width="185" height="75" alt="image" src="https://github.com/user-attachments/assets/057085d1-a4e1-42d1-9fc7-f1490702001b" />
 
 - Upload the transportation datasets (19820_network_distance_2021.npz).
