@@ -1,0 +1,30 @@
+{
+  "cbsa": "19820",
+  "created_at": "2026-09-20T18:11:27-05:00",
+  "stage1_pbf": "/Users/yuejing/osm_data/telework_ec/extracts/19820/19820_buffer30km_220101.osm.pbf",
+  "buffer_km": 30,
+  "osm_snapshot": "220101",
+  "routing_engine": "OSRM",
+  "routing_algorithm": "CH",
+  "routing_weight": "distance",
+  "distance_units": "miles",
+  "osrm_port": 5001,
+  "origin_chunk": 200,
+  "destination_chunk": 200,
+  "max_table_size": 450,
+  "intrazonal_rule": "sqrt(ALAND/pi)",
+  "snap_connector_policy": "Representative points are snapped to the routable road network; snap distance is retained as QA and is not added to route distance.",
+  "distance_profile": "/Users/yuejing/osm_data/telework_ec/profiles/osrm_distance/car.lua",
+  "distance_profile_sha256": "a6eb406f9f5faa70fd86fa78ee320936a5416b87e3d6e56f557d0f658ad9861a",
+  "osrm_version": "v26.9.0",
+  "origin_file": "/Users/yuejing/Library/CloudStorage/OneDrive-NorthDakotaUniversitySystem/Research/Remote Work&EC/Data/04_EC_inputs/coordinates/ALL30_EC_origin_points_internal_OD_weighted_2021.csv",
+  "destination_file": "/Users/yuejing/Library/CloudStorage/OneDrive-NorthDakotaUniversitySystem/Research/Remote Work&EC/Data/04_EC_inputs/coordinates/ALL30_EC_destination_points_internal_OD_weighted_2021.csv",
+  "final_npz": "/Users/yuejing/Library/CloudStorage/OneDrive-NorthDakotaUniversitySystem/Research/Remote Work&EC/Data/05_Distance/road_network/19820/19820_network_distance_2021.npz",
+  "qa_json": "/Users/yuejing/Library/CloudStorage/OneDrive-NorthDakotaUniversitySystem/Research/Remote Work&EC/Data/05_Distance/road_network/19820/19820_network_distance_QA.json",
+  "snap_qa_csv": "/Users/yuejing/Library/CloudStorage/OneDrive-NorthDakotaUniversitySystem/Research/Remote Work&EC/Data/05_Distance/road_network/19820/19820_network_snap_QA_2021.csv",
+  "npz_keys": [
+    "distance_miles",
+    "origin_geoids",
+    "destination_geoids"
+  ]
+}
